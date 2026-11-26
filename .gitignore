@@ -1,0 +1,13 @@
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+
+*.tif
+HW1/ana_maria_stefan.jpg
+HW2/Ground_Truth/
+HW2/PartA_Test_Images/
+HW2/Pratheepan_Dataset/
+HW3/IIT_DB_selectie/
+HW4/Brain_Tumor/
+HW4/download/
